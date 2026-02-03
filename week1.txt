@@ -1,0 +1,7 @@
+import random (ertuğrul gazi)
+r=random.random()
+if r < 0.5:
+   print("yazı")
+
+else:
+   print("tura")
