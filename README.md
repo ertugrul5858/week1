@@ -1,1 +1,1 @@
-bu çalışma 1. hafta biçin yapıldı
+bu çalışma 1. hafta için yapıldi
